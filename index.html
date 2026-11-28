@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pad2PS — Ecossistema oficial: Dock, Launcher, Controller e Connect</title>
+    <meta name="description" content="Portal oficial do ecossistema Pad2PS: Pad2PS Dock para GNOME Shell, Pad2PS Launcher, Pad2PS Controller (tradutor visual X-Input para PlayStation) e Pad2PS Connect." />
+    <link rel="canonical" href="https://www.pad2ps.com.br/" />
+    <meta name="theme-color" content="#FF2A85" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.pad2ps.com.br/" />
+    <meta property="og:title" content="Pad2PS — Ecossistema oficial" />
+    <meta property="og:description" content="Dock para GNOME Shell, Launcher estilo console, Controller com tradução visual e Connect para integração PC ↔ Android." />
+    <meta property="og:image" content="https://www.pad2ps.com.br/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Pad2PS — Dock, Launcher, Controller e Connect" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://www.pad2ps.com.br/og-image.png" />
+    <meta name="twitter:site" content="@Pad2PS" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#projetos">Ir para os projetos</a>
+
+    <header class="nav" id="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="/" aria-label="Pad2PS — página inicial">
+          <img src="/pad2ps-logo.svg" alt="" width="36" height="36" />
+          <span>Pad2PS</span>
+        </a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
+          <a href="#projetos">Projetos</a>
+          <a href="#downloads">Downloads</a>
+          <a href="#documentacao">Documentação</a>
+          <a href="/termos.html">Termos</a>
+          <a href="/contato.html">Contato</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn btn-primary btn-sm" href="https://pad2ps.com.br/controller">Abrir Controller</a>
+          <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap hero-inner">
+          <p class="eyebrow">Ecossistema oficial · open source</p>
+          <h1>Quatro apps, uma experiência<br /><span class="grad">Pad2PS</span> no seu PC.</h1>
+          <p class="lead">
+            O Pad2PS reúne as ferramentas que faltavam para jogar no computador: uma dock modular
+            para o GNOME, uma central de jogos controlada pelo gamepad, um tradutor visual de
+            controles e a ponte entre o PC e o Android.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://pad2ps.com.br/controller">Abrir Controller</a>
+            <a class="btn btn-ghost" href="#projetos">Conhecer os projetos</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>4</strong> aplicativos</li>
+            <li><strong>Linux · Windows · Android</strong></li>
+            <li><strong>GPL-3.0 / MIT</strong></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="projetos">
+        <div class="wrap">
+          <header class="section-head">
+            <h2>Os projetos do ecossistema</h2>
+            <p>Cada app resolve uma parte do dia a dia — e todos conversam entre si.</p>
+          </header>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-top">
+                <img class="card-logo" src="/logos/dock.svg" alt="Logo do Pad2PS Dock" width="56" height="56" />
+                <div>
+                  <h3>Pad2PS Dock</h3>
+                  <p class="card-tag">Dock modular para GNOME Shell</p>
+                </div>
+              </div>
+              <p class="card-text">
+                Quatro estilos de menu — Windows 7, Windows 10, Windows 11 e GNOME/iOS —, pílula de
+                música, prévias de janelas, multi-monitor e painel dinâmico.
+              </p>
+              <ul class="chips">
+                <li>Linux</li>
+                <li>GNOME 45–51</li>
+                <li>GSettings</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-primary btn-sm" data-release-link="RbtSwift/Pad2PS-Dock" href="https://github.com/RbtSwift/Pad2PS-Dock/releases/latest">Baixar</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/RbtSwift/Pad2PS-Dock">Repositório</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <img class="card-logo" src="/logos/launcher.svg" alt="Logo do Pad2PS Launcher" width="56" height="56" />
+                <div>
+                  <h3>Pad2PS Launcher</h3>
+                  <p class="card-tag">Central de jogos estilo console</p>
+                </div>
+              </div>
+              <p class="card-text">
+                Organize bibliotecas, emuladores e atalhos em uma interface de sofá, navegável
+                100% pelo gamepad, com capas, favoritos e retomada rápida.
+              </p>
+              <ul class="chips">
+                <li>Linux</li>
+                <li>Windows</li>
+                <li>Android</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-primary btn-sm" data-release-link="RbtSwift/Pad2PS-Launcher" href="https://github.com/RbtSwift/Pad2PS-Launcher/releases/latest">Baixar</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/RbtSwift/Pad2PS-Launcher">Repositório</a>
+              </div>
+            </article>
+
+            <article class="card card-featured">
+              <div class="card-top">
+                <img class="card-logo" src="/logos/controller.svg" alt="Logo do Pad2PS Controller" width="56" height="56" />
+                <div>
+                  <h3>Pad2PS Controller</h3>
+                  <p class="card-tag">Tradutor visual X-Input → PlayStation</p>
+                </div>
+              </div>
+              <p class="card-text">
+                Testador de controle online, guia visual em tempo real, treino de combos, overlay
+                para OBS e exportação pronta para DuckStation, PCSX2 e RetroArch.
+              </p>
+              <ul class="chips">
+                <li>Web</li>
+                <li>Linux</li>
+                <li>Windows</li>
+                <li>Android</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-primary btn-sm" href="https://pad2ps.com.br/controller">Abrir Controller</a>
+                <a class="btn btn-ghost btn-sm" data-release-link="RbtSwift/Pad2PS-Controller" href="https://github.com/RbtSwift/Pad2PS-Controller/releases/latest">Baixar app</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <img class="card-logo" src="/logos/connect.svg" alt="Logo do Pad2PS Connect" width="56" height="56" />
+                <div>
+                  <h3>Pad2PS Connect</h3>
+                  <p class="card-tag">PC ↔ Android na mesma rede</p>
+                </div>
+              </div>
+              <p class="card-text">
+                Envie arquivos, espelhe a área de transferência, controle mídia e dispare comandos
+                entre o computador e o celular pela rede local, sem nuvem.
+              </p>
+              <ul class="chips">
+                <li>Linux</li>
+                <li>Windows</li>
+                <li>Android</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-primary btn-sm" data-release-link="RbtSwift/Pad2PS-Connect" href="https://github.com/RbtSwift/Pad2PS-Connect/releases/latest">Baixar</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/RbtSwift/Pad2PS-Connect">Repositório</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="downloads">
+        <div class="wrap">
+          <header class="section-head">
+            <h2>Downloads e releases</h2>
+            <p>Todos os pacotes são publicados no GitHub, com código-fonte e notas de versão.</p>
+          </header>
+
+          <ul class="release-list">
+            <li data-repo="RbtSwift/Pad2PS-Dock">
+              <img src="/logos/dock.svg" alt="" width="32" height="32" />
+              <span class="release-name">Pad2PS Dock</span>
+              <span class="release-version" data-version>—</span>
+              <a href="https://github.com/RbtSwift/Pad2PS-Dock/releases">Ver releases →</a>
+            </li>
+            <li data-repo="RbtSwift/Pad2PS-Launcher">
+              <img src="/logos/launcher.svg" alt="" width="32" height="32" />
+              <span class="release-name">Pad2PS Launcher</span>
+              <span class="release-version" data-version>—</span>
+              <a href="https://github.com/RbtSwift/Pad2PS-Launcher/releases">Ver releases →</a>
+            </li>
+            <li data-repo="RbtSwift/Pad2PS-Controller">
+              <img src="/logos/controller.svg" alt="" width="32" height="32" />
+              <span class="release-name">Pad2PS Controller</span>
+              <span class="release-version" data-version>—</span>
+              <a href="https://github.com/RbtSwift/Pad2PS-Controller/releases">Ver releases →</a>
+            </li>
+            <li data-repo="RbtSwift/Pad2PS-Connect">
+              <img src="/logos/connect.svg" alt="" width="32" height="32" />
+              <span class="release-name">Pad2PS Connect</span>
+              <span class="release-version" data-version>—</span>
+              <a href="https://github.com/RbtSwift/Pad2PS-Connect/releases">Ver releases →</a>
+            </li>
+          </ul>
+
+          <p class="note">
+            O <strong>Pad2PS Controller</strong> também roda direto no navegador, sem instalar nada:
+            <a href="https://pad2ps.com.br/controller">pad2ps.com.br/controller</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="documentacao">
+        <div class="wrap">
+          <header class="section-head">
+            <h2>Documentação</h2>
+            <p>Instalação, empacotamento e detalhes técnicos ficam no README de cada repositório.</p>
+          </header>
+
+          <div class="docs">
+            <a class="doc" href="https://github.com/RbtSwift/Pad2PS-Dock#readme">
+              <strong>Pad2PS Dock</strong>
+              <span>Instalação no GNOME Shell, presets de menu e empacotamento .zip/.rpm/.deb</span>
+            </a>
+            <a class="doc" href="https://github.com/RbtSwift/Pad2PS-Launcher#readme">
+              <strong>Pad2PS Launcher</strong>
+              <span>Bibliotecas, emuladores, atalhos e navegação por gamepad</span>
+            </a>
+            <a class="doc" href="https://github.com/RbtSwift/Pad2PS-Controller#readme">
+              <strong>Pad2PS Controller</strong>
+              <span>Mapa de botões, diagnóstico de analógicos, overlay e exportação</span>
+            </a>
+            <a class="doc" href="https://github.com/RbtSwift/Pad2PS-Connect#readme">
+              <strong>Pad2PS Connect</strong>
+              <span>Pareamento local, transferência de arquivos e comandos remotos</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="wrap cta-inner">
+          <div>
+            <h2>Comece pelo Controller</h2>
+            <p>Conecte um controle por USB ou Bluetooth e veja cada botão traduzido ao vivo.</p>
+          </div>
+          <a class="btn btn-primary" href="https://pad2ps.com.br/controller">Acessar /controller</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <img src="/pad2ps-logo.svg" alt="" width="40" height="40" />
+          <div>
+            <strong>Pad2PS</strong>
+            <p>Ecossistema open source para jogar no PC.</p>
+          </div>
+        </div>
+
+        <div class="footer-cols">
+          <div>
+            <h3>Projetos</h3>
+            <a href="https://github.com/RbtSwift/Pad2PS-Dock">Pad2PS Dock</a>
+            <a href="https://github.com/RbtSwift/Pad2PS-Launcher">Pad2PS Launcher</a>
+            <a href="https://github.com/RbtSwift/Pad2PS-Controller">Pad2PS Controller</a>
+            <a href="https://github.com/RbtSwift/Pad2PS-Connect">Pad2PS Connect</a>
+          </div>
+          <div>
+            <h3>Site</h3>
+            <a href="/termos.html">Termos e privacidade</a>
+            <a href="/contato.html">Contato</a>
+            <a href="https://pad2ps.com.br/controller">Abrir Controller</a>
+            <a href="https://github.com/RbtSwift/Pad2PS-Site">Código deste site</a>
+          </div>
+          <div>
+            <h3>Comunidade</h3>
+            <a href="https://discord.gg/TWfKNvGkcj">Discord</a>
+            <a href="https://x.com/Pad2PS">X / Twitter</a>
+            <a href="mailto:contato@pad2ps.com.br">contato@pad2ps.com.br</a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Pad2PS · Ravi Rosa</span>
+        <span>Dock: GPL-3.0 · Launcher, Controller e Connect: MIT</span>
+      </div>
+    </footer>
+
+    <script src="/js/site.js" defer></script>
+  </body>
+</html>
