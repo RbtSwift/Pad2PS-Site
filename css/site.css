@@ -100,14 +100,15 @@ h1, h2, h3 { font-family: 'Montserrat', system-ui, sans-serif; line-height: 1.15
 .hero-facts strong { color: var(--text); font-weight: 600; }
 
 /* --------------------------------------------------------------- sections */
-.section { padding: 76px 0; }
+.section { padding: 76px 0; scroll-margin-top: 88px; }
 .section-alt { background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .section-head { max-width: 660px; margin-bottom: 36px; }
 .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 700; letter-spacing: -0.02em; }
 .section-head p { margin: 12px 0 0; color: var(--muted); }
 
 /* ----------------------------------------------------------------- cards */
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(272px, 1fr)); gap: 20px; }
+.cards { display: grid; grid-template-columns: 1fr; gap: 20px; }
+@media (min-width: 720px) { .cards { grid-template-columns: repeat(2, 1fr); } }
 .card {
   display: flex; flex-direction: column; gap: 16px;
   padding: 22px; border-radius: var(--radius);
